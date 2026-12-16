@@ -4,6 +4,8 @@
 # Bilder har ingen hash — endrer du et bilde, gi det nytt filnavn.
 /*
   Cache-Control: public, max-age=0, must-revalidate
+  # HSTS: nettleseren skal alltid bruke https mot oss (1 år). Uten includeSubDomains og preload med vilje.
+  Strict-Transport-Security: max-age=31536000
 
 /assets/*
   Cache-Control: public, max-age=3600
