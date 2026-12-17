@@ -629,6 +629,8 @@ godkjenning samme dag):
   `jobTitle` i strukturerte data paa alle 13 sider og en `hasCredential`-node med
   `educationalLevel: "Master"` paa /om/. Hele hasCredential-noden er fjernet —
   den fantes utelukkende for aa hevde graden. Gjeninnfoer den ikke.
+- **Mastergrad i organisasjon og ledelse (oppgitt av Bengt 17.12.2026).** Skrives alltid med
+  fagretningen, i tillegg til «ingenioer»: aldri bare «master», aldri «sivilingenioer».
 - **Erfaring er 17+ aar**, ikke 15+. Tallet sto 12 steder, blant annet som
   hero-stat og split-stat paa forsiden.
 - **Konsul-vervet er fjernet.** «Honoraer konsul for Ungarn i Bergen (under
