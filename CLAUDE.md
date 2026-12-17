@@ -625,12 +625,11 @@ godkjenning samme dag):
 
 ## Personinformasjon og priser (07.09.2026)
 
-- **Bengt er ingenioer, ikke sivilingenioer.** Tittelen sto 32 steder, inkludert
-  `jobTitle` i strukturerte data paa alle 13 sider og en `hasCredential`-node med
-  `educationalLevel: "Master"` paa /om/. Hele hasCredential-noden er fjernet —
-  den fantes utelukkende for aa hevde graden. Gjeninnfoer den ikke.
-- **Mastergrad i organisasjon og ledelse (oppgitt av Bengt 17.12.2026).** Skrives alltid med
-  fagretningen, i tillegg til «ingenioer»: aldri bare «master», aldri «sivilingenioer».
+- **Bengt presenteres med mastergraden (Bengts beslutning 17.12.2026):** «Daglig leder» og
+  «Master i organisasjon og ledelse», alltid med fagretningen. Ikke kall Bengt «ingenioer», og
+  aldri «ingenioer» og «master» sammen. Aldri «sivilingenioer» (historikk: tittelen og en
+  `hasCredential`-node om teknisk master ble fjernet 07.09.2026). `jobTitle` i strukturerte
+  data er «Daglig leder».
 - **Erfaring er 17+ aar**, ikke 15+. Tallet sto 12 steder, blant annet som
   hero-stat og split-stat paa forsiden.
 - **Konsul-vervet er fjernet.** «Honoraer konsul for Ungarn i Bergen (under
