@@ -630,7 +630,7 @@ godkjenning samme dag):
   aldri «ingenioer» og «master» sammen. Aldri «sivilingenioer» (historikk: tittelen og en
   `hasCredential`-node om teknisk master ble fjernet 07.09.2026). `jobTitle` i strukturerte
   data er «Daglig leder».
-- **Erfaring er 17+ aar**, ikke 15+. Tallet sto 12 steder, blant annet som
+- **Erfaring er «naermere 20 aar»** (Bengt 17.12.2026; var 17+). Historikk: Tallet sto 12 steder, blant annet som
   hero-stat og split-stat paa forsiden.
 - **Konsul-vervet er fjernet.** «Honoraer konsul for Ungarn i Bergen (under
   svergelse)» sto som kulepunkt under Kvalifikasjoner paa /for-advokater/ og som
