@@ -1,0 +1,40 @@
+*{box-sizing:border-box} body{margin:0;background:#FAFAF7;color:#1D1F1C;font:18px/1.55 'Helvetica Neue',Helvetica,Arial,sans-serif}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:28px 6vw}
+nav{display:flex;flex-wrap:wrap;gap:8px 30px} nav a{white-space:nowrap} a{color:#23512B}
+section{padding:72px 6vw}
+h1{font-size:clamp(40px,5.4vw,72px);line-height:1.06;font-weight:300;letter-spacing:-.02em;margin:0 0 26px;max-width:13em}
+h2{font-size:clamp(28px,3vw,40px);line-height:1.15;font-weight:300;margin:0 0 28px;max-width:18em}
+h3{font-size:23px;font-weight:400;margin:0}
+.ingress{font-size:21px;max-width:34em}
+.knapp{display:inline-block;background:#23512B;color:#fff;padding:13px 26px;font-size:16px;margin-right:22px}
+.stor{display:block;width:100%;height:min(62vw,620px);object-fit:cover;filter:saturate(.75)}
+.linje{display:grid;grid-template-columns:1.2fr 1.8fr auto;gap:28px;align-items:baseline;border-top:1px solid #DEDED6;padding:24px 0}
+.linje p{margin:0}
+.to{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.to.forst{padding-top:30px} .to.tekst{align-items:start}
+.hoy{width:100%;height:620px;object-fit:cover;filter:saturate(.75)}
+.side-om{display:grid;grid-template-columns:1fr 2.4fr;gap:4vw}
+dl{display:grid;grid-template-columns:1fr 1fr;column-gap:6vw;margin:0}
+dl div{border-top:1px solid #DEDED6;padding:16px 0} dt{font-size:15px;color:#5C625A} dd{margin:0;font-size:20px}
+.smal{max-width:860px}
+.sitat{border-top:1px solid #DEDED6;border-bottom:1px solid #DEDED6}
+blockquote{margin:0 0 18px;font-size:clamp(24px,2.6vw,34px);line-height:1.35;font-weight:300;max-width:32em}
+footer{margin:0 6vw;border-top:1px solid #DEDED6;padding:28px 0 48px;font-size:15px}
+@media(max-width:760px){.to,.side-om,dl{grid-template-columns:1fr}.linje{grid-template-columns:1fr auto;gap:8px 16px}
+.linje p{grid-column:1/-1;grid-row:2}.hoy{height:380px}nav{gap:8px 18px}section{padding-top:48px;padding-bottom:48px}h3{font-size:20px}}
+.merke{color:inherit;font-weight:700;text-decoration:none} a{text-underline-offset:3px}
+nav a,.linje,.knapp,.mer,footer a{text-decoration:none}
+.knapp{color:#fff}
+a.linje{color:inherit} a.linje span{color:#23512B} a.linje:hover h3{color:#23512B}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:5vw;align-items:start}
+.vaer-boks{display:block;border-top:1px solid #DEDED6;border-bottom:1px solid #DEDED6;padding:16px 0;color:inherit;text-decoration:none}
+.vaer-boks p{margin:0}
+.vaer-boks-tittel{font-size:15px;color:#5C625A;padding-bottom:8px}
+.vaer-tredogn{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;min-height:110px}
+.vaer-dag-navn,.vaer-mm{font-size:14px;color:#5C625A}
+.vaer-ikon{width:28px;height:28px;display:block;margin:6px auto;color:#23512B}
+.vaer-temp{font-size:20px}
+.vaer-flagg{display:flex;gap:8px;font-size:14px;margin-top:8px}
+.vaer-flagg svg{width:16px;height:16px;flex:0 0 16px;--niva-gul:#f2d01c;--niva-oransje:#e8890c;--niva-rod:#c22a1c;--ink:#1D1F1C}
+.vaer-boks-lenke{display:block;font-size:15px;color:#23512B;margin-top:12px}
+@media(max-width:900px){.intro{grid-template-columns:1fr}}

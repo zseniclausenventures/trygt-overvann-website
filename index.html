@@ -26,8 +26,7 @@
 <meta name="author" content="Bengt Zseni-Clausen, Trygt Overvann™">
 <link rel="icon" type="image/png" href="/favicon.png?v=1a9b02e0c6">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=725f9f40fa">
-<link rel="preload" href="/assets/styles.css?v=1c1b3eeb55" as="style">
-<link rel="stylesheet" href="/assets/styles.css?v=1c1b3eeb55">
+<link rel="stylesheet" href="/assets/forside.css">
 <script type="application/ld+json">{
 "@context": "https://schema.org",
 "@type": [
@@ -230,249 +229,57 @@
 }</script>
 </head>
 <body>
-<nav class="nav" id="mainNav" aria-label="Hovedmeny">
-  <div class="nav-inner">
-    <a class="nav-brand" href="/" aria-label="Trygt Overvann™ &mdash; forside">
-      <img class="nav-logo" src="/assets/logo-lys-96.webp" alt="" width="38" height="38" loading="eager" decoding="async">
-      <div class="nav-name">Trygt Overvann™ <small>&mdash; Bergen</small></div>
-    </a>
-    <ul class="nav-links">
-      <li><a href="/">Hjem</a></li>
-      <li><a href="/tjenester/">Tjenester</a></li>
-      <li><a href="/for-advokater/">For advokater</a></li>
-      <li><a href="/om/">Om oss</a></li>
-      <li><a href="/kontakt/">Kontakt</a></li>
-    </ul>
-    <a class="nav-cta" href="/kontakt/">Ta kontakt</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Åpne meny" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
+<header>
+  <a class="merke" href="/">Trygt Overvann™</a>
+  <nav aria-label="Hovedmeny"><a href="/tjenester/">Tjenester</a><a href="/for-advokater/">For advokater</a><a href="/om/">Om oss</a><a href="/kontakt/">Kontakt</a><a href="/vaervarsel/">Varsel</a></nav>
+</header>
 <main id="main">
-<section class="hero" aria-label="Introduksjon">
-  <img class="hero-img" src="/assets/Vann%20Bryggen.webp" alt="Bryggen i Bergen med vann på gaten" width="1209" height="629" fetchpriority="high" decoding="async">
-  <div class="hero-overlay"></div>
-  <!-- Tegnes av /assets/vaer.js. Skjelettet har fast høyde, så heroen ikke
-       hopper når varselet kommer. Skjules under 900 px — over bildet blir den
-       liggende oppå overskriften. -->
-  <a class="vaer-boks pa-bilde" href="/vaervarsel/" aria-label="Værvarsel og farevarsler"><p class="vaer-boks-tittel">Varsel</p><div class="vaer-tredogn"><div class="vaer-dag"></div><div class="vaer-dag"></div><div class="vaer-dag"></div></div><span class="vaer-boks-lenke">&nbsp;</span></a>
-  <div class="hero-content">
-    <div class="hero-left">
-      <p class="hero-label">Trygt Overvann™ &mdash; Bergen</p>
-      <h1 class="hero-title">Overvann håndtert<br><em>med faglig presisjon.</em></h1>
-      <p class="hero-desc">Spesialist på vannrelatert klimarisiko. Uavhengig rådgivning fra reguleringsplan til rammesøknad, i hele Norge med kontor i Bergen.</p>
-    </div>
-    <div class="hero-right">
-      <div class="hero-stat-row">
-        <div class="hero-stat"><div class="hero-stat-val">17+</div><div class="hero-stat-lbl">År erfaring</div></div>
-        <div class="hero-stat"><div class="hero-stat-val">07</div><div class="hero-stat-lbl">Fagområder</div></div>
-        <div class="hero-stat"><div class="hero-stat-val">100%</div><div class="hero-stat-lbl">Uavhengig</div></div>
-      </div>
-      <div class="hero-btns">
-        <a class="btn-hero-primary" href="/kontakt/">Ta kontakt</a>
-        <a class="btn-hero-ghost" href="/tjenester/">Se tjenester</a>
-      </div>
-    </div>
+<img class="stor" src="/assets/Vann%20Bryggen.webp" alt="Bryggen i Bergen med vann på gaten" width="1209" height="629" fetchpriority="high" decoding="async">
+<section class="intro">
+  <div>
+    <h1>Overvann håndtert med faglig presisjon.</h1>
+    <p class="ingress">Spesialist på vannrelatert klimarisiko. Uavhengig rådgivning fra reguleringsplan til rammesøknad, i hele Norge med kontor i Bergen.</p>
+    <p><a class="knapp" href="/kontakt/">Ta kontakt</a> <a class="mer" href="/tjenester/">Se tjenester →</a></p>
   </div>
+  <a class="vaer-boks" href="/vaervarsel/" aria-label="Værvarsel og farevarsler"><p class="vaer-boks-tittel">Varsel</p><div class="vaer-tredogn"><div class="vaer-dag"></div><div class="vaer-dag"></div><div class="vaer-dag"></div></div><span class="vaer-boks-lenke">&nbsp;</span></a>
 </section>
-
-<section class="services-band" aria-labelledby="tjenester-overskrift">
-  <div class="inner">
-    <div class="section-head">
-      <div>
-        <p class="section-eyebrow">Tjenester</p>
-        <h2 class="section-title" id="tjenester-overskrift">Hva vi leverer</h2>
-      </div>
-      <a class="section-link" href="/tjenester/">Alle tjenester &#8594;</a>
-    </div>
-    <div class="svc-grid">
-      <a class="svc-card featured" href="/tjenester/overvannsradgivning/">
-        <img class="svc-img" src="/assets/card-regnbed.webp" alt="Regnbed med trær og møblering i Thorvald Meyers gate, Oslo" width="800" height="1067" loading="lazy" decoding="async">
-        <div class="svc-card-inner">
-          <span class="svc-num">01</span>
-          <h3 class="svc-name">Overvannsrådgivning og prosjektering</h3>
-          <p class="svc-desc">Dimensjonering i tråd med TEK17, Norsk Vann og lokale klimaforhold.</p>
-          <span class="svc-arr">&#8594;</span>
-        </div>
-      </a>
-      <a class="svc-card" href="/tjenester/va-prosjektering/">
-        <span class="svc-num">02</span>
-        <h3 class="svc-name">VA-prosjektering</h3>
-        <p class="svc-desc">VA-rammeplan til reguleringsplan og prosjektering til rammesøknad.</p>
-        <div class="svc-tags"><span class="svc-tag">VA-anlegg</span><span class="svc-tag">Norsk Vann</span></div>
-        <span class="svc-arr">&#8594;</span>
-      </a>
-      <a class="svc-card" href="/tjenester/klimatilpasning/">
-        <span class="svc-num">03</span>
-        <h3 class="svc-name">Klimatilpasning og flomvurderinger</h3>
-        <p class="svc-desc">Fremtidssikker dimensjonering for Norges nedbørsforhold.</p>
-        <div class="svc-tags"><span class="svc-tag">Klimafaktor</span><span class="svc-tag">Flomanalyse</span></div>
-        <span class="svc-arr">&#8594;</span>
-      </a>
-      <a class="svc-card" href="/tjenester/uavhengig-kontroll/">
-        <span class="svc-num">04</span>
-        <h3 class="svc-name">Uavhengig kontroll</h3>
-        <p class="svc-desc">SAK10 kontroll av prosjektering og utførelse, tiltaksklasse 1 og 2.</p>
-        <div class="svc-tags"><span class="svc-tag">SAK10</span></div>
-        <span class="svc-arr">&#8594;</span>
-      </a>
-      <a class="svc-card" href="/tjenester/havnivaastigning/">
-        <span class="svc-num">05</span>
-        <h3 class="svc-name">Havnivåstigning og stormflo</h3>
-        <p class="svc-desc">Vurderinger etter TEK17 §7-2 for kystnære prosjekter.</p>
-        <div class="svc-tags"><span class="svc-tag">TEK17 §7-2</span></div>
-        <span class="svc-arr">&#8594;</span>
-      </a>
-      <a class="svc-card" href="/tjenester/eu-taksonomi-crva/">
-        <span class="svc-num">06</span>
-        <h3 class="svc-name">EU-taksonomi: Klimarisiko og CRVA</h3>
-        <p class="svc-desc">CRVA etter Appendix A &mdash; spesialist på vannrelatert klimarisiko.</p>
-        <div class="svc-tags"><span class="svc-tag">CRVA</span><span class="svc-tag">Appendix A</span><span class="svc-tag">DNSH</span></div>
-        <span class="svc-arr">&#8594;</span>
-      </a>
-      <a class="svc-card" href="/tjenester/breeam-nor/">
-        <span class="svc-num">07</span>
-        <h3 class="svc-name">BREEAM-NOR rådgivning</h3>
-        <p class="svc-desc">Dokumentasjon for LE 07 og LE 08 i sertifiseringsprosessen.</p>
-        <div class="svc-tags"><span class="svc-tag">LE 07</span><span class="svc-tag">LE 08</span></div>
-        <span class="svc-arr">&#8594;</span>
-      </a>
-    </div>
-  </div>
+<section>
+  <h2>Hva vi leverer</h2>
+  <a class="linje" href="/tjenester/overvannsradgivning/"><h3>Overvannsrådgivning og prosjektering</h3><p>Dimensjonering i tråd med TEK17, Norsk Vann og lokale klimaforhold.</p><span aria-hidden="true">→</span></a>
+  <a class="linje" href="/tjenester/va-prosjektering/"><h3>VA-prosjektering</h3><p>VA-rammeplan til reguleringsplan og prosjektering til rammesøknad.</p><span aria-hidden="true">→</span></a>
+  <a class="linje" href="/tjenester/klimatilpasning/"><h3>Klimatilpasning og flomvurderinger</h3><p>Fremtidssikker dimensjonering for Norges nedbørsforhold.</p><span aria-hidden="true">→</span></a>
+  <a class="linje" href="/tjenester/uavhengig-kontroll/"><h3>Uavhengig kontroll</h3><p>SAK10 kontroll av prosjektering og utførelse, tiltaksklasse 1 og 2.</p><span aria-hidden="true">→</span></a>
+  <a class="linje" href="/tjenester/havnivaastigning/"><h3>Havnivåstigning og stormflo</h3><p>Vurderinger etter TEK17 §7-2 for kystnære prosjekter.</p><span aria-hidden="true">→</span></a>
+  <a class="linje" href="/tjenester/eu-taksonomi-crva/"><h3>EU-taksonomi: klimarisiko og CRVA</h3><p>CRVA etter Appendix A, spesialist på vannrelatert klimarisiko.</p><span aria-hidden="true">→</span></a>
+  <a class="linje" href="/tjenester/breeam-nor/"><h3>BREEAM-NOR rådgivning</h3><p>Dokumentasjon for LE 07 og LE 08 i sertifiseringsprosessen.</p><span aria-hidden="true">→</span></a>
 </section>
-
-<section class="split-about" aria-labelledby="om-overskrift">
-  <img class="split-img" src="/assets/split-forsenkning.webp" alt="Forsenkning for overvannshåndtering ved Carl Berners plass" width="900" height="1200" loading="lazy" decoding="async">
-  <div class="split-content">
-    <p class="split-eyebrow">Om Trygt Overvann™</p>
-    <h2 class="split-heading" id="om-overskrift">Vi er et lite firma.<br>Det er en styrke.</h2>
-    <p class="split-text">Bengt Zseni-Clausen leder firmaet med over 17 års erfaring fra krevende prosjekter i hele Norge. Vi leverer i hele landet, med kontor i Bergen. Ingen mellomledd. Ingen interessekonflikter.</p>
-    <a class="btn-primary" href="/om/" style="align-self:flex-start">Les mer om oss</a>
-    <div class="split-stats">
-      <div class="split-stat"><div class="split-stat-val">17+</div><div class="split-stat-lbl">År erfaring</div></div>
-      <div class="split-stat"><div class="split-stat-val">100%</div><div class="split-stat-lbl">Uavhengig</div></div>
-      <div class="split-stat"><div class="split-stat-val">Bergen</div><div class="split-stat-lbl">Lokal ekspertise</div></div>
-      <div class="split-stat"><div class="split-stat-val">07</div><div class="split-stat-lbl">Fagområder</div></div>
-    </div>
-  </div>
+<section class="to">
+  <img class="hoy" src="/assets/overvannsrenne%20steinsatt%20med%20rist%20ensj%C3%B8.webp" alt="Steinsatt overvannsrenne med rist langs en stålkant" width="1200" height="1600" loading="lazy" decoding="async">
+  <div><h2>Vi er et lite firma. Det er en styrke.</h2><p>Bengt Zseni-Clausen leder firmaet med over 17 års erfaring fra krevende prosjekter i hele Norge. Vi leverer i hele landet, med kontor i Bergen. Ingen mellomledd. Ingen interessekonflikter.</p><p><a href="/om/">Les mer om oss →</a></p></div>
 </section>
-
-<section class="expertise-band" aria-labelledby="standarder-overskrift">
-  <div class="inner">
-    <div class="section-head">
-      <div>
-        <p class="section-eyebrow">Faglig tyngde</p>
-        <h2 class="section-title" id="standarder-overskrift">Standarder vi jobber etter</h2>
-      </div>
-    </div>
-    <div class="exp-grid">
-      <div class="exp-item"><div class="exp-item-label">Byggteknisk</div><div class="exp-item-name">TEK17 &mdash; Tekniske krav til byggverk</div></div>
-      <div class="exp-item"><div class="exp-item-label">VA-normer</div><div class="exp-item-name">Norsk Vann rapporter og VA-normer</div></div>
-      <div class="exp-item"><div class="exp-item-label">Sertifisering</div><div class="exp-item-name">BREEAM-NOR LE 07 og LE 08</div></div>
-      <div class="exp-item"><div class="exp-item-label">Kontroll</div><div class="exp-item-name">SAK10 tiltaksklasse 1 og 2</div></div>
-      <div class="exp-item"><div class="exp-item-label">EU-regelverk</div><div class="exp-item-name">EU Taksonomi &mdash; CRVA klimarisiko</div></div>
-      <div class="exp-item"><div class="exp-item-label">Hydraulikk</div><div class="exp-item-name">IVF-kurver, Aron-Kibler, Kirpich</div></div>
-    </div>
-  </div>
+<section>
+  <h2>Standarder vi jobber etter</h2>
+  <dl><div><dt>Byggteknisk</dt><dd>TEK17, tekniske krav til byggverk</dd></div><div><dt>VA-normer</dt><dd>Norsk Vann rapporter og VA-normer</dd></div><div><dt>Sertifisering</dt><dd>BREEAM-NOR LE 07 og LE 08</dd></div><div><dt>Kontroll</dt><dd>SAK10 tiltaksklasse 1 og 2</dd></div><div><dt>EU-regelverk</dt><dd>EU-taksonomi, CRVA klimarisiko</dd></div><div><dt>Hydraulikk</dt><dd>IVF-kurver, Aron-Kibler, Kirpich</dd></div></dl>
 </section>
-
-<section class="split-climate" aria-labelledby="klima-overskrift">
-  <div class="split-content">
-    <p class="split-eyebrow">Klimatilpasning</p>
-    <h2 class="split-heading" id="klima-overskrift">Klimaet endrer seg.<br>Vi hjelper deg å ligge foran.</h2>
-    <p class="split-text">Mer nedbør, kraftigere regn, høyere havnivå. Vi vurderer klimarisiko og dimensjonerer infrastruktur for fremtidens vær.</p>
-    <a class="btn-primary" href="/tjenester/klimatilpasning/" style="align-self:flex-start">Les mer</a>
-  </div>
-  <img class="split-img" src="/assets/split-flom-under-bro.webp" alt="Flom under bro etter kraftig nedbør" width="900" height="517" loading="lazy" decoding="async">
+<section class="smal">
+  <h2>Klimaet endrer seg. Vi hjelper deg å ligge foran.</h2>
+  <p>Mer nedbør, kraftigere regn, høyere havnivå. Vi vurderer klimarisiko og dimensjonerer infrastruktur for fremtidens vær.</p>
+  <p><a href="/tjenester/klimatilpasning/">Les mer →</a></p>
 </section>
-
-<section class="reviews-band" aria-labelledby="omtaler-overskrift">
-  <div class="inner">
-    <div class="rev-head">
-      <div>
-        <p class="section-eyebrow">Omtaler</p>
-        <h2 class="section-title" id="omtaler-overskrift">Hva kundene sier</h2>
-      </div>
-      <p class="rev-score">
-        <b>5,0</b>
-        <span class="rev-stars" role="img" aria-label="5 av 5 stjerner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></span>
-        <span>av 2 anmeldelser p&aring; Google</span>
-      </p>
-    </div>
-    <div class="rev-track">
-      <!-- Sitatene er ordrette gjengivelser av Google-anmeldelser. Endre ALDRI ordlyden,
-           heller ikke firmanavnet: kunden skrev «Trygt Overvann AS» i august 2025, og en
-           navnesveip over nettstedet skal ikke treffe teksten her. -->
-      <figure class="rev-card">
-        <blockquote class="rev-quote">&laquo;Trygt Overvann AS har levert et arbeid av sv&aelig;rt h&oslash;y kvalitet. De fremst&aring;r som faglig meget sterke, leverer godt skriftlig materiale, og har gjennomf&oslash;rt oppdraget til avtalt tid og kostnad. Det er f&aring; selskaper som tar p&aring; seg mindre oppdrag for privatpersoner innen overvannsutfordringer, da dette vanligvis h&aring;ndteres av st&oslash;rre akt&oslash;rer. Trygt Overvann AS fyller et viktig behov i markedet, og jeg kan varmt anbefale deres tjenester videre&raquo;</blockquote>
-        <figcaption class="rev-meta">
-          <span class="rev-name">Petter B&oslash;e</span>
-          <time class="rev-date" datetime="2025-08-06">6. august 2025</time>
-        </figcaption>
-      </figure>
-    </div>
-    <a class="rev-link" href="https://g.page/r/Cb4FJteZWBr6EBM" target="_blank" rel="noopener">Se alle omtaler p&aring; Google</a>
-  </div>
+<section class="sitat">
+  <blockquote>«Trygt Overvann AS har levert et arbeid av svært høy kvalitet. De fremstår som faglig meget sterke, leverer godt skriftlig materiale, og har gjennomført oppdraget til avtalt tid og kostnad.»</blockquote>
+  <p>Petter Bøe, utdrag av anmeldelse på Google. <a href="https://g.page/r/Cb4FJteZWBr6EBM" target="_blank" rel="noopener">Se alle omtaler →</a></p>
 </section>
-
-<section class="cta-band">
-  <div class="inner">
-    <div>
-      <h2 class="cta-heading">Har du et prosjekt som trenger<br><em>skikkelig faglig fundament?</em></h2>
-      <p class="cta-sub">Vi svarer raskt og alltid direkte fra ansvarlig ingeniør.</p>
-    </div>
-    <div class="cta-btns">
-      <a class="btn-primary" href="/kontakt/">Ta kontakt</a>
-      <a class="btn-ghost" href="/tjenester/">Se tjenester</a>
-    </div>
-  </div>
+<section>
+  <h2>Har du et prosjekt som trenger skikkelig faglig fundament?</h2>
+  <p>Vi svarer raskt og alltid direkte fra ansvarlig ingeniør.</p>
+  <p><a class="knapp" href="/kontakt/">Ta kontakt</a> <a class="mer" href="/tjenester/">Se tjenester →</a></p>
 </section>
-
 </main>
-<footer class="site-footer">
-  <div class="footer-body">
-    <div class="footer-brand">
-      <a class="footer-brand-row" href="/">
-        <img class="footer-logo" src="/assets/logo-96.webp" alt="" width="30" height="30" loading="lazy">
-        <span class="footer-brand-name">Trygt Overvann™</span>
-      </a>
-      <p class="footer-desc">Spesialist på vannrelatert klimarisiko &mdash; Bergen, Norge.</p>
-    </div>
-    <div>
-      <p class="footer-col-title">Tjenester</p>
-      <ul class="footer-links">
-        <li><a href="/tjenester/overvannsradgivning/">Overvannsrådgivning</a></li>
-        <li><a href="/tjenester/va-prosjektering/">VA-prosjektering</a></li>
-        <li><a href="/tjenester/klimatilpasning/">Klimatilpasning</a></li>
-        <li><a href="/tjenester/uavhengig-kontroll/">Uavhengig kontroll</a></li>
-        <li><a href="/tjenester/havnivaastigning/">Havnivåstigning</a></li>
-        <li><a href="/tjenester/breeam-nor/">BREEAM-NOR</a></li>
-        <li><a href="/tjenester/eu-taksonomi-crva/">Klimarisiko og CRVA</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="footer-col-title">Firma</p>
-      <ul class="footer-links">
-        <li><a href="/om/">Om oss</a></li>
-        <li><a href="/for-advokater/">For advokater</a></li>
-        <li><a href="/kontakt/">Kontakt</a></li>
-      </ul>
-    </div>
-    <div>
-      <p class="footer-col-title">Kontakt</p>
-      <ul class="footer-links">
-        <li><a href="tel:+4790010671">+47 900 10 671</a></li>
-        <li><a href="mailto:kontakt@trygtovervann.no">kontakt@trygtovervann.no</a></li>
-        <li><span>Bergen</span></li>
-      </ul>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>&copy; 2026 OhJoy Ventures AS &middot; org.nr. 932 480 956.</span>
-    <span>Trygt Overvann™ er et varemerke som drives av OhJoy Ventures AS.</span>
-  </div>
+<footer>
+  <a href="tel:+4790010671">+47 900 10 671</a> · <a href="mailto:kontakt@trygtovervann.no">kontakt@trygtovervann.no</a> · Bergen<br>
+  © 2026 OhJoy Ventures AS · org.nr. 932 480 956. Trygt Overvann™ er et varemerke som drives av OhJoy Ventures AS.
 </footer>
-<script src="/assets/nav.js?v=9a915a98a6" defer></script>
-<script src="/assets/vaer.js?v=2c7f9e6f09" defer></script>
-</body></html>
+<script src="/assets/vaer.js" defer></script>
+</body>
+</html>
