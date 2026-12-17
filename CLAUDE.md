@@ -7,6 +7,14 @@ farevarsler» og DEPLOY.md.
 
 Deploy: git-auto-deploy er AV. Deploy skjer manuelt via wrangler — se DEPLOY.md for full instruks og den eksakte kommandoen.
 
+## Uttrykk «Dyp grønn» (fra 17.12.2026, gjelder foran eldre avsnitt om farger og skrifter)
+
+Ett stilark (`assets/styles.css`): bunn `#FAFAF7`, tekst `#1D1F1C`, grønn `#23512B` kun på knapper og
+lenker, tynne streker, dempede bilder, Helvetica Neue/Arial. Skriftfilene i `assets/fonts/` brukes ikke
+lenger. Værboksen har samme farge uansett vær. Logo og tjenestenumre vises ikke. Ingen uthevet tekst i
+avsnitt. Før endringer: `~/ClaudeCode/active/nettside-motor/laering/REGLER.md`. Forrige utforming: commit
+`986dd4c`.
+
 ## Lokal klon (sist oppdatert 2026-08-03)
 
 Mappa er `~/ClaudeCode/active/trygt-overvann-website`. Den het `~/zsen-tovw-check`
